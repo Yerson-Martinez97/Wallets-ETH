@@ -22,7 +22,7 @@ const hdWalletData = {
     derivedWallets
 };
 
-fs.writeFileSync('hd_wallet.json', JSON.stringify(hdWalletData, null, 4));
+fs.writeFileSync('01_hd_wallet.json', JSON.stringify(hdWalletData, null, 4));
 
 console.log('Billetera HD creada con 3 direcciones derivadas:');
 console.log(hdWalletData);

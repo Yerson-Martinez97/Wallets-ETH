@@ -1,0 +1,20 @@
+{
+    "mnemonic": "select focus hidden sting shrug payment ribbon emerge sing prevent curtain stick",
+    "derivedWallets": [
+        {
+            "path": "m/44'/60'/0'/0/0",
+            "address": "0xe6D9307c1B24fd680b36191b1EF2502B9C85D37f",
+            "privateKey": "0x3f64787340600503314b77f6ddaa15885b2a05b5836d2f39366df884d1c7224b"
+        },
+        {
+            "path": "m/44'/60'/0'/0/1",
+            "address": "0xc812EFeD78554b3e59EF1d844B7897320dA928D9",
+            "privateKey": "0x7be64077c9568a3c699bc757522d2bf8ed18eb0225145df9e550e67217fd40ba"
+        },
+        {
+            "path": "m/44'/60'/0'/0/2",
+            "address": "0x74166B777B29b32Aed8CD18f316Af93043112e6F",
+            "privateKey": "0xb195bed46544bea22acd82bddceda15d0173d21080598f57238890b80908562c"
+        }
+    ]
+}

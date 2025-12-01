@@ -1,0 +1,20 @@
+{
+    "mnemonic": "loan slight tenant erode text trigger monitor girl fork account acquire drop",
+    "derivedWallets": [
+        {
+            "path": "m/44'/60'/0'/0/0",
+            "address": "0x30b19082AcAa985eD4d0E4c0A6d9BB511180310D",
+            "privateKey": "0x8fbb65e513d494516353f7cd65dfa834d1a38d9439011a4557cd7c4f00f128c2"
+        },
+        {
+            "path": "m/44'/60'/0'/0/1",
+            "address": "0x7CeBA52ecb7ec7d11310C09150CF5133c93a6187",
+            "privateKey": "0x2dc0b4ace1af89491a53e663b4f48b7fc3988aeac6bfed02ef94bb0980e22499"
+        },
+        {
+            "path": "m/44'/60'/0'/0/2",
+            "address": "0x08b59f3e1ccFC9f5dF0a52160A1E6ed6f21950B6",
+            "privateKey": "0x8ce0f41ae67f5a695b269081738c5210c9cec1f14017467efcc42cdd000740f3"
+        }
+    ]
+}

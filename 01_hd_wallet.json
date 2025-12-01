@@ -1,20 +1,55 @@
 {
-    "mnemonic": "select focus hidden sting shrug payment ribbon emerge sing prevent curtain stick",
+    "mnemonic": "galaxy ladder clarify mimic chronic perfect firm planet civil rapid stereo reopen",
     "derivedWallets": [
         {
             "path": "m/44'/60'/0'/0/0",
-            "address": "0xe6D9307c1B24fd680b36191b1EF2502B9C85D37f",
-            "privateKey": "0x3f64787340600503314b77f6ddaa15885b2a05b5836d2f39366df884d1c7224b"
+            "address": "0x13dB383E6F6e6DD133cb9a95C0f0d37a5D06d12b",
+            "privateKey": "0x2da49769a9056ac590ae25a82b7eb2c09f6f9a782268cd4a5cf219a498c7f004"
         },
         {
             "path": "m/44'/60'/0'/0/1",
-            "address": "0xc812EFeD78554b3e59EF1d844B7897320dA928D9",
-            "privateKey": "0x7be64077c9568a3c699bc757522d2bf8ed18eb0225145df9e550e67217fd40ba"
+            "address": "0x359d655C61A0df7fFf662dDc372C436B338C40f5",
+            "privateKey": "0xc685d58c3c1e900d32797a1994b52fea9c223a93fa65d38c09f97b7da7824ad5"
         },
         {
             "path": "m/44'/60'/0'/0/2",
-            "address": "0x74166B777B29b32Aed8CD18f316Af93043112e6F",
-            "privateKey": "0xb195bed46544bea22acd82bddceda15d0173d21080598f57238890b80908562c"
+            "address": "0x84405F9F202a50Bc396860D1d6D45D4D239c5494",
+            "privateKey": "0xa747ee59e8975fc419cfe11c356520bfaa1afbfdd6fb5d9be91c08d681aa4708"
+        },
+        {
+            "path": "m/44'/60'/0'/0/3",
+            "address": "0x1b4ec29de2617EcE6e5BDDc7e65FdC5C89f535dA",
+            "privateKey": "0x1aa4d4441409003f825e1781b2f38845c476443776cea648f285387321fb808f"
+        },
+        {
+            "path": "m/44'/60'/0'/0/4",
+            "address": "0x1D9F1A9B7834cfDC9b13f803A00A7f1B024ec1eE",
+            "privateKey": "0xd337f0487158577de85215ec6f3dd04293426afa80fe7ac99c8e7676ee9dbf1a"
+        },
+        {
+            "path": "m/44'/60'/0'/0/5",
+            "address": "0x6F742e2395F76b7D93D0F119D9E258158612AdC8",
+            "privateKey": "0x1a9cd27646a18f976e6c7c67c8f40c0b0537db42c26187f9b6c1bf7d82490d7b"
+        },
+        {
+            "path": "m/44'/60'/0'/0/6",
+            "address": "0xA2612CFeba9b6939C95c9CadEd5360561dC66300",
+            "privateKey": "0xfa8a05887006d6f39c370f7966306baa2b435be958a083583e2aa9090e385472"
+        },
+        {
+            "path": "m/44'/60'/0'/0/7",
+            "address": "0x9cB6571b18aECdeC7C48425477fa52f3Bc425eE4",
+            "privateKey": "0x6980b07b8b09514508d467173e80c17671c4c28a975a8ac7d497482233d8de54"
+        },
+        {
+            "path": "m/44'/60'/0'/0/8",
+            "address": "0xAe6Fcd4BbF400CB89fdC229Ef7319BEC719dD566",
+            "privateKey": "0xee87e1932c6609d17237efce924851d9160be84b3569e011bcf1031ee9b318fd"
+        },
+        {
+            "path": "m/44'/60'/0'/0/9",
+            "address": "0x7C45bFb9008E078599666EdD08c7cF32544B7A06",
+            "privateKey": "0xb48ca83731246509dde5077636c2679734927cb3c574f49c2f59c0c2c557a9ab"
         }
     ]
 }

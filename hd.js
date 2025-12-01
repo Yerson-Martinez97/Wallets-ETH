@@ -1,28 +1,53 @@
-const { ethers } = require('ethers');
-const fs = require('fs');
+const express = require("express");
+const { ethers } = require("ethers");
+const fs = require("fs");
 
-// Crear billetera HD (semilla madre)
-const mnemonic = ethers.Wallet.createRandom().mnemonic.phrase;
-const hdNode = ethers.utils.HDNode.fromMnemonic(mnemonic);
+const app = express();
+app.use(express.json());
 
-// Por ejemplo, generamos 3 direcciones derivadas
-const derivedWallets = [];
-for (let i = 0; i < 3; i++) {
-    const childNode = hdNode.derivePath(`m/44'/60'/0'/0/${i}`);
-    derivedWallets.push({
-        path: childNode.path,
-        address: childNode.address,
-        privateKey: childNode.privateKey
-    });
-}
+// Archivo donde se guardará la wallet
+const FILE_PATH = "01_hd_wallet.json";
 
-// Guardar en JSON
-const hdWalletData = {
-    mnemonic,
-    derivedWallets
-};
+app.get("/api/hd-wallet", (req, res) => {
+  try {
+    // Crear semilla y nodo padre
+    const mnemonic = ethers.Wallet.createRandom().mnemonic.phrase;
+    const hdNode = ethers.utils.HDNode.fromMnemonic(mnemonic);
 
-fs.writeFileSync('01_hd_wallet.json', JSON.stringify(hdWalletData, null, 4));
+    // Número de direcciones (puede venir por query)
+    const count = parseInt(req.query.count || "3", 10);
 
-console.log('Billetera HD creada con 3 direcciones derivadas:');
-console.log(hdWalletData);
+    const derivedWallets = [];
+    for (let i = 0; i < count; i++) {
+      const child = hdNode.derivePath(`m/44'/60'/0'/0/${i}`);
+      derivedWallets.push({
+        path: child.path,
+        address: child.address,
+        privateKey: child.privateKey,
+      });
+    }
+
+    const walletData = {
+      mnemonic,
+      derivedWallets,
+    };
+
+    // Guardar o sobrescribir el archivo JSON
+    fs.writeFileSync(FILE_PATH, JSON.stringify(walletData, null, 4));
+
+    // Enviar la respuesta al cliente
+    res.json(walletData);
+
+    // Imprimir en consola lo que se guardó
+    console.log(`Archivo ${FILE_PATH} actualizado:`);
+    console.log(JSON.stringify(walletData, null, 4));
+
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+const PORT = 3000;
+app.listen(PORT, () => {
+  console.log(`API HD Wallet escuchando en http://localhost:${PORT}`);
+});

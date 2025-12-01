@@ -4,7 +4,9 @@
   "description": "",
   "main": "hd.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node hd.js",
+    "dev-hd": "nodemon hd.js",
+    "dev-nohd": "nodemon nohd.js"
   },
   "keywords": [],
   "author": "",
@@ -13,5 +15,8 @@
     "dotenv": "^17.2.3",
     "ethers": "^5.8.0",
     "fs": "^0.0.1-security"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
   }
 }

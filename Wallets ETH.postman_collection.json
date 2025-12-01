@@ -1,0 +1,34 @@
+{
+	"info": {
+		"_postman_id": "14787d42-a823-4392-8180-c6a72f013921",
+		"name": "Wallets ETH",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50384897"
+	},
+	"item": [
+		{
+			"name": "hd-wallet_count",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "hd-wallet",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "orphan-wallet",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}

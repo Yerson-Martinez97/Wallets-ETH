@@ -1,20 +1,40 @@
-// orphan.js
+const express = require('express');
 const { ethers } = require('ethers');
 const fs = require('fs');
 
-// Crear billetera huérfana (completamente independiente)
-const wallet = ethers.Wallet.createRandom();
+const app = express();
+app.use(express.json());
 
-// Armamos el objeto a guardar
-const data = {
-    address: wallet.address,
-    privateKey: wallet.privateKey,
-    // el mnemonic existe, pero NO se usa como raíz para más direcciones
-    mnemonic: wallet.mnemonic.phrase
-};
+// Endpoint que crea, guarda y muestra la billetera huérfana
+app.get('/api/orphan-wallet', (req, res) => {
+    try {
+        const wallet = ethers.Wallet.createRandom();
 
-// Guardamos en archivo JSON
-fs.writeFileSync('02_orphan_wallet.json', JSON.stringify(data, null, 4));
+        const data = {
+            address: wallet.address,
+            privateKey: wallet.privateKey,
+            mnemonic: wallet.mnemonic.phrase
+        };
 
-console.log('Billetera huérfana creada y guardada en orphan_wallet.json');
-console.log(data);
+        // Guardar en archivo con formato bonito
+        fs.writeFileSync(
+            '02_orphan_wallet.json',
+            JSON.stringify(data, null, 4)
+        );
+
+        // Mostrar en consola tal cual
+        console.log(JSON.stringify(data, null, 4));
+
+        // Responder al cliente
+        res.json(data);
+
+    } catch (err) {
+        console.error(err);
+        res.status(500).json({ error: err.message });
+    }
+});
+
+const PORT = 3000;
+app.listen(PORT, () => {
+    console.log(`API Orphan Wallet escuchando en http://localhost:${PORT}`);
+});
